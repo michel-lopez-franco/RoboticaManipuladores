@@ -1,0 +1,1 @@
+Este repositorio intento explicar conceptos de robotica de manipuladores, utilizando python.
